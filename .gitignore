@@ -1,0 +1,29 @@
+# Ignore Python bytecode files
+__pycache__/
+*.pyc
+*.pyo
+google_apis/__pycache__/
+
+# Ignore virtual environment directories
+venv/
+
+# Ignore IDE configuration files
+.idea/
+.vscode/
+
+# Ignore Docker and Kubernetes files
+.docker/
+.k8s/
+
+# Exclude specific files
+!service-account-key.json
+
+# Ignore local environment files
+.env/
+.env
+.envrc
+
+# Ignore other sensitive files or logs
+*.log
+*.bak
+*.swp
